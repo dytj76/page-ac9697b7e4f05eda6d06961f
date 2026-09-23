@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "033ecac103dd3f864d322292",
+  "owner": "dytj76",
+  "repo": "page-ac9697b7e4f05eda6d06961f",
+  "title": "fly云(flycloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ac9697b7e4f05eda6d06961f",
+      "a": "fly云(flycloud)",
+      "b": "机场官网线路发布页",
+      "entity": "fly云(flycloud)",
+      "brand": "fly云(flycloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bc883be3f43a68662078121f2bc0d98cd3a02e6559d297283fe475bdd35c8c2e",
+      "content": {
+        "primary_entity": "fly云(flycloud)",
+        "keyword1": "fly云(flycloud)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据手机、电脑或路由器选择对应客户端，用订阅地址完成导入。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后下载合适客户端，导入订阅地址即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置 fly云",
+          "AI_DESCRIPTION": "，聚焦海外网络加速场景，提供按月或按年订阅的流量套餐。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备；团队版每月 1000GB 流量、支持 20 台设备。客户端覆盖手机、电脑和路由器，导入订阅后即可连接。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，旗舰版每月 300GB，团队版每月 1000GB。按年付分别为 ¥150/年、¥350/年、¥850/年。日常轻度使用可选基础版，多设备或流媒体需求较多可选旗舰版。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备在线，旗舰版支持 5 台，团队版支持 20 台。可在手机、电脑等日常设备上同时连接，超出数量时新设备会无法登录，需先断开其他设备。",
+          "AI_FAQ_ANSWER_3": "先确认设备系统，再选择对应客户端；登录后复制订阅地址，粘贴到客户端的订阅管理或配置导入位置，更新节点后选择线路连接即可。路由器端同样导入订阅地址。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化和 7x24 优先工单支持；团队版提供 VIP 专属高带宽节点、企业定制路由和专属客户经理服务。普通流媒体解锁基础版即可使用。",
+          "AI_FAQ_ANSWER_5": "月付适合短期或试用，年付可节省较多费用。三个套餐均按自然月或自然年计费，到期前可随时在用户中心调整套餐或续费。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "fly云套餐流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "怎么导入订阅地址？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量到线路质量，按实际使用场景选择。",
+          "AI_FEATURES_TITLE": "选择 fly云 的三个参考点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15、年付 ¥150，100GB 流量适合单人日常浏览；旗舰版 300GB 适合流媒体和多设备；团队版 1000GB 适合团队协作。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，根据手机、电脑、平板和路由器的数量选择对应设备数。",
+          "AI_FEATURE_TEXT_3": "按月订阅灵活调整，按年付更省费用；旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "按周期与线路选",
+          "AI_GUIDE_INTRO": "确定使用设备后，挑选合适套餐并完成客户端订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "fly云提供按月或按年订阅的海外网络加速套餐，覆盖基础、旗舰和团队三档。根据设备数量和流量需求选择对应方案，导入订阅地址后即可在常用客户端连接使用。",
+          "AI_HERO_SUBTITLE": "海外加速，按需选套餐",
+          "AI_HIGHLIGHT_1": "基础版 100GB 月流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备同时在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。按流量和设备数对比后选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，在基础版、旗舰版、团队版中选择一档订阅。",
+          "AI_STEP_TEXT_2": "查看对应客户端对系统版本和网络环境的要求，确认设备可以正常使用。",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅地址，更新节点后在客户端连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "fly云 海外加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xingkametal.com",
+    "host": "xingkametal.com"
+  },
+  "file_hashes": {
+    "index.html": "653f4cab0188b863b2e390e6102a00de42d149ccbe4684d324b3a9139aa46fd3",
+    "sitemap.xml": "3714521cddf3799e6db1012a85a0ba4b12d1b9cfba56fda5eba3ff7ff80be994",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3b67ef202aa4dbb8ff9ebc24c83dd75a430433deb57c246df33c3dbfbb12e4af",
+    "robots.txt": "7980d787fb8747dac1d1f37e6e96185426cf6097074184f10fb0b3cc832b28b1",
+    "39e6538c1bebd9441cd1ceca47f787a9.txt": "35febc22514c3bab099635a1183a55047be91e3c4195333e342c0f5df268f972"
+  },
+  "revision": "9ca10762ad2ed23c9112ef6e001e80fbd2cf6f5813acdb185a63d1bdea7ca25e"
+}
